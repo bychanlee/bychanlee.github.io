@@ -24,7 +24,7 @@ Department of Physics, Sogang University.
 
 **Enabling large language model agents for high-fidelity many-body perturbation theory calculations** \
 Benran Zhang, **Byeongchan Lee**, Zien Zhu, Chih-En Hsu, Zhenfa Zheng, Hung-Chung Hsueh, Young Woo Choi, Mauro Del Ben, and Zhenglu Li. \
-Accepted for publication in *APL Computational Physics* on December 14, 2026. \
+Accepted for publication in *APL Computational Physics*. \
 [arXiv:2610.20779](https://arxiv.org/abs/2610.20779)
 
 **Anisotropic Γ-Valley Interlayer Excitonic Emission in Anisotropic-Isotropic 2D Heterostructures** \
