@@ -22,6 +22,11 @@ Department of Physics, Sogang University.
 
 **Journal Articles**
 
+**Enabling large language model agents for high-fidelity many-body perturbation theory calculations** \
+Benran Zhang, **Byeongchan Lee**, Zien Zhu, Chih-En Hsu, Zhenfa Zheng, Hung-Chung Hsueh, Young Woo Choi, Mauro Del Ben, and Zhenglu Li. \
+Accepted for publication in *APL Computational Physics* on December 14, 2026. \
+[arXiv:2610.20779](https://arxiv.org/abs/2610.20779)
+
 **Anisotropic Γ-Valley Interlayer Excitonic Emission in Anisotropic-Isotropic 2D Heterostructures** \
 Tae Keun Yun†, **Byeongchan Lee†**, Soyeong Kwon, Jieun Yeon, Doohee Cho, Young Woo Choi, Kwanpyo Kim, and SungWoo Nam. \
 *ACS Nano* **20**, 26215–26223 (2026). \
@@ -29,10 +34,6 @@ Tae Keun Yun†, **Byeongchan Lee†**, Soyeong Kwon, Jieun Yeon, Doohee Cho, Yo
 † Equal contribution.
 
 **Preprints**
-
-**Enabling large language model agents for high-fidelity many-body perturbation theory calculations** \
-Benran Zhang, **Byeongchan Lee**, Zien Zhu, Chih-En Hsu, Zhenfa Zheng, Hung-Chung Hsueh, Young Woo Choi, Mauro Del Ben, and Zhenglu Li. \
-Preprint (2026). [arXiv:2610.20779](https://arxiv.org/abs/2610.20779)
 
 **Polymorphous Structural Landscapes Drive Broadband Optical Response in Water-Stable Mixed-Halide Antiperovskites** \
 Sahiba Bano, Ghita Khatiri, Mitisha Jain, Prince Sharma, Saurabh Saini, **Byeongchan Lee**, Young Woo Choi, Zhenglu Li, Rajiv Kumar Singh, Soumitra Satapathi, Satoshi Ishii, Marios Zacharias, and Francisco Palazon. \
